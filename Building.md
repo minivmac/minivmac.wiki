@@ -60,3 +60,12 @@ export PATH=$PATH:.
 make clean
 make -j $(nproc)
 ```
+
+4. Distributing
+
+You need at least the following two files:
+```
+minivmac.exe
+SDL2.dll
+```
+The later one can be found in <code>/usr/x86_64-w64-mingw32/bin/SDL2.dll</code>
